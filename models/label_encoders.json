@@ -1,0 +1,12 @@
+{
+  "department_classes": [
+    "Billing & Accounts",
+    "Electricity",
+    "Waste-Water/Sewage",
+    "Water Supply"
+  ],
+  "severity_classes": [
+    "High",
+    "Low"
+  ]
+}

@@ -1,0 +1,109 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1773517657.693814   20552 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1773517658.925130   20552 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+INFO:     Started server process [22264]
+INFO:     Waiting for application startup.
+I0000 00:00:1773517660.279306   20552 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+E0000 00:00:1773517662.872472   20552 util.cc:131] oneDNN supports DT_BOOL only on platforms with AVX-512. Falling back to the default Eigen-based implementation if present.
+============================================================
+CivicFix API Starting Up...
+============================================================
+Database initialized successfully!
+Loading ML model and configurations...
+Model loaded from: C:\AI\ekajalakkam\civic_fix\src\..\models\grievance_model.keras
+Vectorizer config loaded from: C:\AI\ekajalakkam\civic_fix\src\..\models\vectorizer_config.json
+Label encoders loaded from: C:\AI\ekajalakkam\civic_fix\src\..\models\label_encoders.json
+ML model loading complete!
+INFO:     127.0.0.1:51326 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51328 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51330 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51332 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55174 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55176 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50402 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50404 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50406 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50408 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50410 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50412 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50414 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50416 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51438 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51440 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51442 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51444 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51446 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51448 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54369 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54371 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54373 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54375 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54377 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54383 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54385 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54387 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54389 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54391 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54396 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54115 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54125 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54127 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54132 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54134 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54136 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54138 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54140 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54142 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54144 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54146 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54148 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54150 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54152 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54154 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54156 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54158 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54160 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54162 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54164 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54166 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54168 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54170 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54172 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54174 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54176 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54178 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54180 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54182 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54184 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54186 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54188 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54194 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54196 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54198 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54200 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54202 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54204 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54206 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54208 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54210 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54212 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54214 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54216 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54218 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54220 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54222 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54224 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54226 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54228 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54230 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54232 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54237 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54239 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54241 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54243 - "POST /submit_complaint HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54245 - "POST /submit_complaint HTTP/1.1" 200 OK
